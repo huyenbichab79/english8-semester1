@@ -1,0 +1,12 @@
+ENGLISH 8 - GLOBAL SUCCESS - SEMESTER I
+
+Port: http://localhost:5173
+
+Cach chay:
+1. Mo dung thu muc co file package.json bang VSCode.
+2. Mo Terminal.
+3. Chay: npm install
+4. Chay: npm run dev
+5. Mo: http://localhost:5173
+
+Khong dung cong 5174 hoac 5175 vi hai cong do da danh cho lop 9.

@@ -1,0 +1,23 @@
+GÓI HERO COLLAGE HIỆN ĐẠI – ENGLISH 8 SEMESTER I
+
+1. Giải nén file ZIP.
+2. Chép đè đúng các thư mục src và public vào dự án HKI.
+3. Khi Windows hỏi, chọn Replace the files in the destination.
+4. Mở Terminal tại thư mục có package.json và chạy:
+
+   npm run dev
+
+5. Kiểm tra tại http://localhost:5173
+6. Khi giao diện đúng, chạy:
+
+   npm run build
+
+7. Kéo thư mục dist mới lên đúng project Netlify HKI hiện tại.
+
+Các file trong gói:
+- src/components/home/HeroBanner.jsx
+- src/styles/hero-collage.css
+- public/images/home/hero-semester1-collage.webp
+
+Gói chỉ thay Hero Banner, không thay Firebase, đăng nhập, dữ liệu Unit,
+tiến độ hay điều hướng.

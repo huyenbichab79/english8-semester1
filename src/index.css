@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+/* Semester I: larger, clearer learning text */
+html { font-size: 17px; }
+body { color: #17201D; }
+
+.semester1-unit-page,
+.semester1-review-page,
+main:not(.english-home-page) {
+  font-size: 18px;
+  color: #26332E;
+}
+
+.semester1-unit-page .text-xs,
+.semester1-review-page .text-xs,
+main:not(.english-home-page) .text-xs {
+  font-size: .94rem !important;
+  line-height: 1.45rem !important;
+}
+
+.semester1-unit-page .text-sm,
+.semester1-review-page .text-sm,
+main:not(.english-home-page) .text-sm {
+  font-size: 1.02rem !important;
+  line-height: 1.68rem !important;
+}
+
+.semester1-unit-page .text-base,
+.semester1-review-page .text-base,
+main:not(.english-home-page) .text-base {
+  font-size: 1.08rem !important;
+  line-height: 1.75rem !important;
+}
+
+main:not(.english-home-page) p,
+main:not(.english-home-page) label,
+main:not(.english-home-page) li,
+main:not(.english-home-page) input,
+main:not(.english-home-page) select,
+main:not(.english-home-page) textarea {
+  line-height: 1.65;
+}
+
+main:not(.english-home-page) button:not([aria-label]) {
+  font-size: 1.02rem;
+  font-weight: 850;
+}
+
+main:not(.english-home-page) input,
+main:not(.english-home-page) select,
+main:not(.english-home-page) textarea {
+  font-size: 1.02rem;
+}
+
+/* Toolbar labels use dark ink on light surfaces for stronger contrast. */
+.semester1-unit-page header nav button,
+.semester1-review-page header nav button {
+  color: #17201D !important;
+  font-size: 1.08rem !important;
+  font-weight: 900 !important;
+}

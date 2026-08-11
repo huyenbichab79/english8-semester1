@@ -1,0 +1,21 @@
+GÓI THAY HERO BANNER HỌC KỲ I
+
+1. Giải nén file ZIP.
+2. Chép đè đúng 3 file/thư mục theo cấu trúc có sẵn:
+
+   src/components/home/HeroBanner.jsx
+   src/styles/home.css
+   public/images/home/hero-semester1.webp
+
+3. Khi Windows hỏi, chọn Replace the files in the destination.
+4. Trong VSCode, mở Terminal và chạy:
+
+   npm run dev
+
+5. Khi giao diện đúng, tạo lại dist:
+
+   npm run build
+
+6. Kéo thư mục dist mới lên đúng project Netlify HKI hiện tại.
+
+Không cần sửa Firebase, không thay đổi dữ liệu Unit, đăng nhập hay tiến độ.

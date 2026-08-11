@@ -1,0 +1,217 @@
+/*
+  Modern Semester I hero collage.
+  This file is intentionally separate from home.css so the rest of the Home
+  layout, Firebase data and navigation remain untouched.
+*/
+
+.hero-banner.hero-banner--collage {
+  min-height: 372px;
+  border-radius: 30px;
+  overflow: hidden;
+  background: #eefaff;
+  box-shadow: 0 18px 45px rgba(32, 109, 88, 0.13);
+}
+
+.hero-banner.hero-banner--collage::before {
+  inset: 6px;
+  border: 2px solid rgba(255, 255, 255, 0.94);
+  border-radius: 25px;
+  z-index: 7;
+}
+
+.hero-banner.hero-banner--collage::after {
+  background:
+    radial-gradient(circle at 17% 18%, rgba(255, 255, 255, 0.72), transparent 28%),
+    linear-gradient(
+      90deg,
+      rgba(239, 250, 255, 0.99) 0%,
+      rgba(239, 250, 255, 0.97) 27%,
+      rgba(239, 250, 255, 0.74) 38%,
+      rgba(239, 250, 255, 0.12) 52%,
+      rgba(239, 250, 255, 0) 65%
+    );
+  z-index: 2;
+}
+
+.hero-banner__image.hero-banner__image--collage {
+  object-fit: cover;
+  object-position: center center;
+  filter: saturate(0.98) contrast(1.01);
+  transform: scale(1.005);
+}
+
+.hero-banner__copy.hero-banner__copy--collage {
+  width: 45%;
+  max-width: 590px;
+  padding: 43px 18px 38px 42px;
+}
+
+.hero-banner__eyebrow.hero-banner__eyebrow--collage {
+  display: inline-flex;
+  align-items: center;
+  min-height: 34px;
+  padding: 7px 15px;
+  border: 1px solid rgba(13, 119, 84, 0.17);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.72);
+  color: #0a7353;
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  box-shadow: 0 7px 20px rgba(32, 109, 88, 0.07);
+  backdrop-filter: blur(7px);
+}
+
+.hero-banner__copy.hero-banner__copy--collage h2 {
+  margin-top: 16px;
+  color: #087151;
+  font-size: clamp(36px, 3.15vw, 52px);
+  line-height: 1.1;
+  letter-spacing: -0.045em;
+  font-weight: 900;
+  text-shadow: 0 2px 0 rgba(255, 255, 255, 0.96);
+}
+
+.hero-banner__copy.hero-banner__copy--collage p {
+  margin-top: 18px;
+  color: #3f5650;
+  font-size: 16px;
+  line-height: 1.6;
+  font-weight: 850;
+}
+
+.hero-banner__button.hero-banner__button--collage {
+  min-width: 206px;
+  min-height: 58px;
+  margin-top: 22px;
+  padding: 15px 31px;
+  border: 2px solid rgba(255, 255, 255, 0.58);
+  background: linear-gradient(180deg, #ff9b43 0%, #ff7d24 100%);
+  color: #fff;
+  font-size: 19px;
+  font-weight: 950;
+  letter-spacing: 0.01em;
+  box-shadow:
+    0 12px 27px rgba(232, 107, 28, 0.28),
+    inset 0 1px rgba(255, 255, 255, 0.55);
+}
+
+.hero-banner__button.hero-banner__button--collage:hover {
+  transform: translateY(-3px);
+  box-shadow:
+    0 16px 34px rgba(232, 107, 28, 0.32),
+    inset 0 1px rgba(255, 255, 255, 0.55);
+}
+
+.hero-banner__next.hero-banner__next--collage {
+  margin-top: 12px;
+  color: #276c59;
+  font-size: 13px;
+  font-weight: 900;
+}
+
+@media (max-width: 1180px) {
+  .hero-banner__copy.hero-banner__copy--collage {
+    width: 49%;
+    padding-left: 34px;
+  }
+
+  .hero-banner__copy.hero-banner__copy--collage h2 {
+    font-size: clamp(34px, 4vw, 46px);
+  }
+}
+
+@media (max-width: 900px) {
+  .hero-banner.hero-banner--collage {
+    min-height: 490px;
+  }
+
+  .hero-banner.hero-banner--collage::after {
+    background: linear-gradient(
+      180deg,
+      rgba(239, 250, 255, 0.99) 0%,
+      rgba(239, 250, 255, 0.96) 36%,
+      rgba(239, 250, 255, 0.53) 51%,
+      rgba(239, 250, 255, 0.05) 69%,
+      rgba(239, 250, 255, 0) 100%
+    );
+  }
+
+  .hero-banner__image.hero-banner__image--collage {
+    object-position: 60% bottom;
+  }
+
+  .hero-banner__copy.hero-banner__copy--collage {
+    width: 100%;
+    max-width: none;
+    padding: 28px 26px 0;
+    text-align: center;
+  }
+
+  .hero-banner__copy.hero-banner__copy--collage p {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero-banner.hero-banner--collage {
+    min-height: 535px;
+    border-radius: 23px;
+  }
+
+  .hero-banner.hero-banner--collage::before {
+    border-radius: 19px;
+  }
+
+  .hero-banner__copy.hero-banner__copy--collage {
+    padding: 24px 18px 0;
+  }
+
+  .hero-banner__eyebrow.hero-banner__eyebrow--collage {
+    min-height: 30px;
+    padding: 6px 11px;
+    font-size: 10px;
+  }
+
+  .hero-banner__copy.hero-banner__copy--collage h2 {
+    margin-top: 13px;
+    font-size: 31px;
+    line-height: 1.12;
+  }
+
+  .hero-banner__copy.hero-banner__copy--collage p {
+    margin-top: 13px;
+    gap: 7px;
+    font-size: 14px;
+  }
+
+  .hero-banner__button.hero-banner__button--collage {
+    min-width: 190px;
+    min-height: 54px;
+    margin-top: 16px;
+    font-size: 17px;
+  }
+
+  .hero-banner__next.hero-banner__next--collage {
+    display: none;
+  }
+
+  .hero-banner__image.hero-banner__image--collage {
+    object-position: 60% bottom;
+  }
+}
+
+@media (max-width: 390px) {
+  .hero-banner.hero-banner--collage {
+    min-height: 510px;
+  }
+
+  .hero-banner__copy.hero-banner__copy--collage h2 {
+    font-size: 28px;
+  }
+
+  .hero-banner__copy.hero-banner__copy--collage p {
+    font-size: 13px;
+  }
+}
